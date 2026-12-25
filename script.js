@@ -118,7 +118,7 @@ fetch('https://raw.githubusercontent.com/rikuto-dev/app/main/AppData.json')
     // フッター
     const copyrightEl = document.getElementById("footer-copyright");
     if (copyrightEl) {
-      copyrightEl.innerHTML = `© Copyright 2025 ${appName} All rights reserved.`;
+      copyrightEl.innerHTML = `© Copyright 2026 ${appName} All rights reserved.`;
     }
 
     // 必要なmetaタグを動的に追加
